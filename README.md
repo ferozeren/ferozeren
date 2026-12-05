@@ -230,16 +230,14 @@
 <h2 align="center">📊 GitHub Stats</h2>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-127%20hrs%2041%20mins-blue?style=for-the-badge)
+![Code Time](http://img.shields.io/badge/Code%20Time-127%20hrs%2054%20mins-blue?style=for-the-badge)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    12 hrs 25 mins      ██████████████████████░░░   88.54 % 
-Python                   1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   07.30 % 
-jsonc                    21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.59 % 
-Markdown                 13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.57 % 
+Markdown                 12 mins             ███████████████████████░░   92.89 % 
+Other                    0 secs              ██░░░░░░░░░░░░░░░░░░░░░░░   07.11 % 
 ```
 
 **I Mostly Code in Rust** 
