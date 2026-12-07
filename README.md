@@ -236,8 +236,8 @@
 
 ```text
 💬 Programming Languages: 
-Markdown                 12 mins             ███████████████████████░░   92.89 % 
-Other                    0 secs              ██░░░░░░░░░░░░░░░░░░░░░░░   07.11 % 
+Markdown                 12 mins             ███████████████████████░░   92.86 % 
+Other                    0 secs              ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
 ```
 
 **I Mostly Code in Rust** 
