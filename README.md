@@ -243,11 +243,11 @@ Other                    0 secs              ██░░░░░░░░░�
 **I Mostly Code in Rust** 
 
 ```text
-Jupyter Notebook         7 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.95 % 
-Python                   5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.82 % 
-TypeScript               3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
-JavaScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.13 % 
-HTML                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.56 % 
+Rust                     12 repos            ████████░░░░░░░░░░░░░░░░░   30.00 % 
+Jupyter Notebook         7 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.50 % 
+Python                   5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
+TypeScript               3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
+JavaScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
 ```
 
 
